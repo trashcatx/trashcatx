@@ -10,8 +10,8 @@ built a manufacturer's security program from nothing as its only security engine
 
 | Project | What it is | Status |
 |---|---|---|
-| [low-noise-detections](https://github.com/xkazumasatox/low-noise-detections) | Detection-as-code where every rule is tested against a recorded attack and against normal activity. [Interactive demo](https://xkazumasatox.github.io/low-noise-detections/) | In development |
-| [phishing-triage](https://github.com/xkazumasatox/phishing-triage) | Command-line tool that parses a suspicious email, extracts and enriches indicators and maps findings to MITRE ATT&CK | Working, tested |
+| [low-noise-detections](https://github.com/trashcatx/low-noise-detections) | Detection-as-code where every rule is tested against a recorded attack and against normal activity. [Interactive demo](https://trashcatx.github.io/low-noise-detections/) | In development |
+| [phishing-triage](https://github.com/trashcatx/phishing-triage) | Command-line tool that parses a suspicious email, extracts and enriches indicators and maps findings to MITRE ATT&CK | Working, tested |
 
 ## Tools I work with
 
